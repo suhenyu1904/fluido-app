@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1000859909448",
+    "project_id": "fluido-app",
+    "storage_bucket": "fluido-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1000859909448:android:20d7b9e8fd4eb55345c77d",
+        "android_client_info": {
+          "package_name": "fluido.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1000859909448-041fb0qjj919jctdni8j6dqmj6cm3sno.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "fluido.app",
+            "certificate_hash": "a045a0b9685b606a872e84a3af4818a328c569a5"
+          }
+        },
+        {
+          "client_id": "1000859909448-997q3gl32m1pk7c8vbie2vs1b0m9a0od.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvFqgxeNiArE5MGNZpn9P4SB00nxWHMcQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1000859909448-997q3gl32m1pk7c8vbie2vs1b0m9a0od.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
